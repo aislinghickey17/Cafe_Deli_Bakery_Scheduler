@@ -28,18 +28,6 @@ weekend_days = [
 
 employees = [
     {
-        "id": 1,
-        "name": "Emma",
-        "role": "Kitchen",
-        "skills": all_skills.copy(),
-        "employment_type": "Full-time",
-        "weekly_hours": 38,
-        "max_weekly_hours": 40,
-        "available_days": all_days.copy(),
-        "unavailable_days": ["Wednesday"],
-        "absence_reason": "Annual Leave"
-    },
-    {
         "id": 2,
         "name": "Jack",
         "role": "Deli/Bakery",
@@ -111,25 +99,6 @@ employees = [
         "weekly_hours": 20,
         "max_weekly_hours": 30,
         "available_days": all_days.copy(),
-        "unavailable_days": [],
-        "absence_reason": None
-    },
-    {
-        "id": 8,
-        "name": "Liam",
-        "role": "Kitchen",
-        "skills": all_skills.copy(),
-        "employment_type": "Part-time",
-        "weekly_hours": 20,
-        "max_weekly_hours": 30,
-        "available_days": [
-            "Monday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-        ],
         "unavailable_days": [],
         "absence_reason": None
     },
