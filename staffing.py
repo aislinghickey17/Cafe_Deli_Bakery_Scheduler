@@ -4,7 +4,7 @@ staffing_requirements = {
     "Kitchen": 1,
     "Deli/Bakery": 1,
     "Front of House": 1,
-    "Washing/Cleaning": 1
+    "Washing/Cleaning": 0
 }
 
 # Lunchtime staffing requirements
@@ -12,7 +12,7 @@ staffing_requirements = {
 lunch_staffing = {
     "Kitchen": 2,
     "Deli/Bakery": 2,
-    "Front of House": 2,
+    "Front of House": 1,
     "Washing/Cleaning": 1
 }
 
