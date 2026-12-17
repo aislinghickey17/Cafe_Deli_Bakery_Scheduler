@@ -1,5 +1,14 @@
 # CAFE / DELI / BAKERY EMPLOYEE DATABASE
 
+# All work areas
+
+all_skills = [
+    "Kitchen",
+    "Deli/Bakery",
+    "Front of House",
+    "Washing/Cleaning"
+]
+
 # Days of the week
 
 all_days = [
@@ -22,6 +31,7 @@ employees = [
         "id": 1,
         "name": "Emma",
         "role": "Kitchen",
+        "skills": all_skills.copy(),
         "employment_type": "Full-time",
         "weekly_hours": 38,
         "max_weekly_hours": 40,
@@ -33,6 +43,7 @@ employees = [
         "id": 2,
         "name": "Jack",
         "role": "Deli/Bakery",
+        "skills": all_skills.copy(),
         "employment_type": "Part-time",
         "weekly_hours": 20,
         "max_weekly_hours": 30,
@@ -44,6 +55,10 @@ employees = [
         "id": 3,
         "name": "Sarah",
         "role": "Front of House",
+        "skills": [
+            "Front of House",
+            "Deli/Bakery"
+        ],
         "employment_type": "Weekend",
         "weekly_hours": 8,
         "max_weekly_hours": 16,
@@ -55,6 +70,7 @@ employees = [
         "id": 4,
         "name": "Michael",
         "role": "Kitchen",
+        "skills": all_skills.copy(),
         "employment_type": "Part-time",
         "weekly_hours": 20,
         "max_weekly_hours": 30,
@@ -66,6 +82,7 @@ employees = [
         "id": 5,
         "name": "Aoife",
         "role": "Deli/Bakery",
+        "skills": all_skills.copy(),
         "employment_type": "Full-time",
         "weekly_hours": 38,
         "max_weekly_hours": 40,
@@ -77,6 +94,7 @@ employees = [
         "id": 6,
         "name": "Daniel",
         "role": "Front of House",
+        "skills": all_skills.copy(),
         "employment_type": "Full-time",
         "weekly_hours": 38,
         "max_weekly_hours": 40,
@@ -88,6 +106,7 @@ employees = [
         "id": 7,
         "name": "Chloe",
         "role": "Washing/Cleaning",
+        "skills": all_skills.copy(),
         "employment_type": "Part-time",
         "weekly_hours": 20,
         "max_weekly_hours": 30,
@@ -99,6 +118,7 @@ employees = [
         "id": 8,
         "name": "Liam",
         "role": "Kitchen",
+        "skills": all_skills.copy(),
         "employment_type": "Part-time",
         "weekly_hours": 20,
         "max_weekly_hours": 30,
@@ -117,6 +137,7 @@ employees = [
         "id": 9,
         "name": "Sophie",
         "role": "Front of House",
+        "skills": all_skills.copy(),
         "employment_type": "Part-time",
         "weekly_hours": 20,
         "max_weekly_hours": 30,
@@ -135,6 +156,10 @@ employees = [
         "id": 10,
         "name": "Ryan",
         "role": "Deli/Bakery",
+        "skills": [
+            "Deli/Bakery",
+            "Front of House"
+        ],
         "employment_type": "Weekend",
         "weekly_hours": 8,
         "max_weekly_hours": 16,
@@ -146,6 +171,10 @@ employees = [
         "id": 11,
         "name": "Katie",
         "role": "Washing/Cleaning",
+        "skills": [
+            "Washing/Cleaning",
+            "Front of House"
+        ],
         "employment_type": "Weekend",
         "weekly_hours": 8,
         "max_weekly_hours": 16,
@@ -157,6 +186,7 @@ employees = [
         "id": 12,
         "name": "Ben",
         "role": "Front of House",
+        "skills": all_skills.copy(),
         "employment_type": "Part-time",
         "weekly_hours": 20,
         "max_weekly_hours": 30,
