@@ -37,4 +37,7 @@ The application automatically generates weekly employee rotas while considering 
 7. Follow the onscreen instructions if recording sickness or selecting a replacement.
 
 No additional Python packages are required.
-Follow the onscreen instructions if recording sickness or selecting a replacement.
+
+
+
+
