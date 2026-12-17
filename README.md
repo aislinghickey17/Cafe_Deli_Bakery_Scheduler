@@ -37,6 +37,5 @@ The application automatically generates weekly employee rotas while considering 
 7. Follow the onscreen instructions if recording sickness or selecting a replacement.
 
 No additional Python packages are required.
-The application will display the weekly rota, employee-hours summary and staffing coverage report.
 Follow the onscreen instructions if recording sickness or selecting a replacement.
 No additional Python packages are requir
